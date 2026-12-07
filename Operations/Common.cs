@@ -121,7 +121,7 @@ namespace AssetsManagement_Admin.Operations
                         if (objResponse.StatusCode == 200)
                         {
                             var listData = JsonConvert.DeserializeObject<List<AssetData>>(objResponse.Data.ToString());
-                            lstBranch = listData.Where(x => !string.IsNullOrEmpty(x.LOCATION)).Select(x => x.LOCATION).Distinct().Select(x => new SelectListItem{Text = x,Value = x}).ToList();
+                            lstBranch = listData.Where(x => !string.IsNullOrEmpty(x.LOCATION)).Select(x => x.LOCATION).Distinct().Select(x => new SelectListItem { Text = x, Value = x }).ToList();
                             lstRegion = listData.Where(x => !string.IsNullOrEmpty(x.Region)).Select(x => x.Region).Distinct().Select(x => new SelectListItem { Text = x, Value = x }).ToList();
                             lstState = listData.Where(x => !string.IsNullOrEmpty(x.State)).Select(x => x.State).Distinct().Select(x => new SelectListItem { Text = x, Value = x }).ToList();
                             obj.Add(lstBranch);

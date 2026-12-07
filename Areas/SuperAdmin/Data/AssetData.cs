@@ -28,6 +28,7 @@ namespace AssetsManagement_Admin.Areas.SuperAdmin.Data
         public string SERIAL_NUMBER { get; set; }
         public string INVENTORY_NO { get; set; }
         public string ASSET_TAG { get; set; }
+        public string RFID { get; set; }
         public string DOCUMENT_NUMBER { get; set; }
         public string DOCUMENT_DATE { get; set; }
         public string AUC_DOCUMENT { get; set; }
